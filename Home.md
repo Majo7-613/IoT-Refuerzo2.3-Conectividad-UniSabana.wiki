@@ -26,10 +26,3 @@ Esta actividad extiende el nodo de monitoreo hídrico del [Challenge #2](https:/
 * [Referencias](Referencias)
 * [Uso de IA](Uso-de-IA)
 
-## Equipo
-
-| Integrante | Aporte en la actividad | GitHub |
-| :--- | :--- | :--- |
-| María José Almanza Caviedes | Documentación y Wiki. Pendiente: demás aportes | [@Majo7-613](https://github.com/Majo7-613) |
-| Pablo Andrés Tamayo González | Variante con MCU y sensores IoT. Pendiente: demás aportes | Pendiente |
-| Simón Martínez García | Pendiente | Pendiente |

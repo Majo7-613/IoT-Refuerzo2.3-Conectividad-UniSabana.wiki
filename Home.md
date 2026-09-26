@@ -14,7 +14,7 @@ Esta actividad extiende el nodo de monitoreo hídrico del [Challenge #2](https:/
 | Simulación de Packet Tracer | [`packet-tracer/red-sabana-centro.pkt`](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/blob/main/packet-tracer/red-sabana-centro.pkt) |
 | Capturas de la validación | [`capturas/`](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/tree/main/capturas) |
 | Guía para reconstruir la red | [`docs/GUIA_PACKET_TRACER.md`](https://github.com/Majo7-613/IoT-Refuerzo2.3-Conectividad-UniSabana/blob/main/docs/GUIA_PACKET_TRACER.md) |
-| Video (5 min) | Pendiente: enlace del video |
+| Video | Entrega en Teams |
 
 ## Índice
 

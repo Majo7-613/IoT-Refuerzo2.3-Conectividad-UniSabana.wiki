@@ -2,6 +2,7 @@
 
 ## Herramientas
 - **Gemini**, como asistente durante todo el refuerzo.
+- **Claude**, como apoyo en la construcción de archivos de Packet Tracer.
 
 ## Para qué se usó
 - **Guía en Packet Tracer:** Acompañamiento paso a paso en la configuración de la red (routers, DHCP, redes inalámbricas y broker MQTT) y en el diagnóstico cuando algo no funcionaba.
